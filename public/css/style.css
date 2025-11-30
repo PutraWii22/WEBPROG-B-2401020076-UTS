@@ -1,0 +1,268 @@
+/* 🌸 STYLE TOKO PARFUM ELEGAN by Dudek */
+
+/* ========== GLOBAL ========== */
+body {
+  background: linear-gradient(180deg, #fff8e1, #fef6d8); /* emas lembut ke bawah */
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5 {
+  font-weight: 600;
+  color: #3b0066;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ========== NAVBAR ========== */
+.custom-navbar {
+  background: linear-gradient(90deg, #5a189a, #7b2cbf);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.navbar-brand {
+  color: #fff !important;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.navbar .nav-link {
+  color: #fff !important;
+  margin-right: 15px;
+  transition: 0.3s ease;
+  font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+  color: #ffd166 !important; /* emas saat hover */
+  transform: scale(1.05);
+}
+
+/* ========== HERO SECTION ========== */
+.hero {
+  background: linear-gradient(135deg, #7b2cbf, #9d4edd);
+  color: white;
+  padding: 100px 40px;
+
+  /* 🔥 Tambahan agar tidak nabrak */
+  margin: 0 auto;
+  width: 85%;                 /* bikin ada jarak kiri-kanan */
+  border-radius: 40px;        /* lebih smooth */
+  box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+
+  /* Tambahan biar smooth responsive */
+  max-width: 1200px;
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.hero p {
+  color: #f3e8ff;
+  font-weight: 300;
+}
+.hero {
+  transform: translateY(20px);
+}
+
+
+/* ========== CARD PRODUK ========== */
+.card {
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+  background-color: #ffffffcc;
+  backdrop-filter: blur(6px);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card img {
+  height: 260px;
+  object-fit: cover;
+}
+
+.card-body {
+  text-align: center;
+  padding: 20px;
+}
+
+.card-body h5 {
+  color: #5a189a;
+  font-weight: 600;
+}
+
+.card-body p {
+  color: #555;
+  font-size: 14px;
+}
+
+.card .btn-dark {
+  background: linear-gradient(90deg, #5a189a, #9d4edd);
+  border: none;
+  border-radius: 25px;
+  padding: 8px 18px;
+  transition: all 0.3s ease;
+}
+
+.card .btn-dark:hover {
+  background: #ffd166;
+  color: #000;
+}
+
+/* ========== BADGE KATEGORI ========== */
+.badge-category {
+  display: inline-block;
+  background: #ffd166;
+  color: #000;
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 15px;
+  margin-bottom: 8px;
+}
+
+/* ========== FOOTER ========== */
+.footer {
+  background: linear-gradient(90deg, #5a189a, #7b2cbf);
+  color: #fff;
+  font-size: 14px;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 50px;
+  letter-spacing: 0.5px;
+}
+
+.footer strong {
+  color: #ffd166;
+}
+
+/* 🌈 WARNA KHAS SETIAP MEREK PARFUM */
+
+.page-mykonos {
+  background: linear-gradient(180deg, #224b6e, #122d44);
+  color: #e3f2fd;
+}
+
+.page-mykonos .card {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #e3f2fd;
+}
+
+.page-mykonos .card h5 {
+  color: #bbdefb; /* biru muda terang */
+}
+
+.page-mykonos .card p {
+  color: #e0f2ff; /* teks biasa lebih lembut */
+}
+
+.page-mykonos .fw-bold.text-primary {
+  color: #90caf9 !important; /* harga tetap biru terang */
+}
+
+.page-mykonos .btn-dark {
+  background: linear-gradient(90deg, #bbdefb, #64b5f6);
+  color: #0d1b2a;
+}
+
+.page-mykonos .btn-dark:hover {
+  background: #fff;
+  color: #0d1b2a;
+}
+
+.page-jayrose {
+  background: linear-gradient(180deg, #3a2619, #1e120c);
+  color: #f5e9da;
+}
+
+.page-jayrose .card {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #fdf5ec;
+}
+
+.page-jayrose .card h5 {
+  color: #ffe8c2; /* krem keemasan */
+}
+
+.page-jayrose .card p {
+  color: #f3e5ab; /* sedikit lebih redup */
+}
+
+.page-jayrose .fw-bold.text-primary {
+  color: #ffcc80 !important; /* harga emas lembut */
+}
+
+.page-jayrose .btn-dark {
+  background: linear-gradient(90deg, #d6a35c, #b58335);
+  color: #fff;
+  border: none;
+}
+
+.page-jayrose .btn-dark:hover {
+  background: #fff;
+  color: #3a2619;
+}
+
+.page-bohe {
+  background: linear-gradient(180deg, #6e4b1f, #3e2912);
+  color: #fff6e0;
+}
+
+.page-bohe .card {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #fff6e0;
+}
+
+.page-bohe .card h5 {
+  color: #ffe0a3; /* keemasan cerah */
+}
+
+.page-bohe .card p {
+  color: #f5deb3; /* krem lembut */
+}
+
+.page-bohe .fw-bold.text-primary {
+  color: #ffd54f !important; /* harga emas terang */
+}
+
+.page-bohe .btn-dark {
+  background: linear-gradient(90deg, #ffcc80, #ffb300);
+  color: #3e2912;
+  border: none;
+}
+
+.page-bohe .btn-dark:hover {
+  background: #fff;
+  color: #3e2912;
+}
+/* ✨ Gaya untuk teks judul Koleksi di setiap halaman merek */
+.text-collection {
+  color: #ffffff;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+  font-size: 2rem;
+  letter-spacing: 1px;
+  animation: fadeInDown 1s ease;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
