@@ -49,7 +49,21 @@
 
         <li class="nav-item"><a class="nav-link" href="/tentang">Tentang</a></li>
         <li class="nav-item"><a class="nav-link" href="/kontak">Kontak</a></li>
+        <li class="nav-item">
+  <a class="nav-link position-relative" href="/keranjang">
+    🛒 Keranjang
+    @if(session('keranjang'))
+      <span class="badge bg-danger position-absolute top-0 start-100 translate-middle">
+        {{ count(session('keranjang')) }}
+      </span>
+    @endif
+  </a>
+</li>
+
+<li class="nav-item"><a class="nav-link" href="/kontak">Kontak</a></li>
+
       </ul>
+      
     </div>
   </div>
 </nav>

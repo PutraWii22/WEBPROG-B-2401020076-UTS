@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 use Illuminate\Support\Collection;
+use App\Models\Produk;
 
 class ParfumController extends Controller
 {
@@ -123,23 +124,22 @@ private $parfums = [
         return view('produk', ['parfums' => $this->parfums]);
     }
 
-    // Detail Produk + produk sejenis
+// DETAIL PRODUK
+
+
     public function detail($nama)
-    {
-        $produk = collect($this->parfums)->firstWhere('nama', urldecode($nama));
-        abort_unless($produk, 404);
+{
+    $nama = str_replace('+', ' ', $nama);
 
-        // Produk lain yang punya seri sama, tapi bukan produk yang sama
-        $related = collect($this->parfums)
-            ->where('seri', $produk['seri'])
-            ->where('nama', '!=', $produk['nama'])
-            ->values();
+    $detail = collect($this->parfums)
+        ->firstWhere('nama', $nama);
 
-        return view('detail', [
-            'detail' => $produk,
-            'related' => $related
-        ]);
+    if (!$detail) {
+        abort(404);
     }
+
+    return view('detail', compact('detail'));
+}
 
     // Filter berdasarkan kategori
     public function kategori($kategori)
@@ -183,4 +183,34 @@ private $parfums = [
     ]);
 }
 
+// Tambah ke keranjang
+public function pesan(Request $request)
+{
+    $keranjang = session()->get('keranjang', []);
+
+    $keranjang[] = [
+        'nama' => $request->nama,
+        'harga' => $request->harga
+    ];
+
+    session(['keranjang' => $keranjang]);
+
+    return redirect('/keranjang')->with('success', 'Produk ditambahkan ke keranjang');
 }
+
+// Halaman keranjang
+public function keranjang()
+{
+    $keranjang = session('keranjang', []);
+    return view('keranjang', compact('keranjang'));
+}
+
+
+
+}
+
+
+
+
+
+
